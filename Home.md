@@ -9,7 +9,7 @@
 ## Información de conexión del circuito
 Se dispone de tres LED en los pines digitales 2,3 y 4 de la tarjeta de desarrollo. Estos tres LED son de color diferente para saber diferenciarlos en la aplicación del sistema. Luego, en los pines digitales 5 y 6 se colocan dos LED más, estos permiten indicar un estado de error o un estado de acierto. Se sugiere el color rojo para el estado de error y el color verde para el estado de acierto.
 
-Por otro lado, el módulo utilizado el HC-05. Este ha sido preconfigurado por el profesor a una frecuencia de envío a 115200 y ese procedimiento no será desarrollado en este wiki.
+Por otro lado, el módulo utilizado el HC-05. Este ha sido preconfigurado por el profesor a una frecuencia de envío a 115200 baudios y ese procedimiento no será desarrollado en este wiki.
 
 # Interfaz en el microcontrolador
 ## Funciones y subrutinas utilizadas
