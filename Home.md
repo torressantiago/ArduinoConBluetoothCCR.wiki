@@ -77,5 +77,10 @@ Para crear la interfaz, se abre un nuevo proyecto en: [http://ai2.appinventor.mi
 2. Del menú desplegado, se arrastra la opción *List Picker* a la interfaz del teléfono.
 3. Se realiza el mismo procedimiento anterior con la opción *Switch*.
 4. Ahora, en el menú *Components* se selecciona el switch creado, el *Switch1*.
-5. En el menú *properties* se busca el cuadro *Text* y en la casilla continua se escribe lo que se quiere que diga el botón.
+5. Vovliendo al menú *Palette*, se ubica *Connectivity* y se arrastra *BluetoothClient* a la interfaz.
+6. En el menú *properties* se busca el cuadro *Text* y en la casilla continua se escribe lo que se quiere que diga el botón.
 6. En la esquina superior derecha, se selecciona la opción *blocks*. Una vez llegue a esta sección, pida a ayuda a su instructor para continuar.
+
+# Resultado Final
+El resultado final debe controlar 3 LED mediante la interfaz en Android y a su vez debe encender un LED verde indicando que todo está funcionando bien y encender uno rojo cuando haya un error en la recepción del dato. La interfaz en Android debe utilizar los recursos del celular para conectarse al módulo Bluetooth mediante el protocolo Bluetooth 2.0.
+![Resultado](https://i.imgur.com/QiIm9Jg.jpg)
