@@ -67,3 +67,15 @@ Por otro lado, el módulo utilizado el HC-05. Este ha sido preconfigurado por el
       }
 
     }
+
+# Interfaz en Android
+## Ejemplo de interfaz para un solo LED
+![Interfaz](https://i.imgur.com/1GEUGR8.png)
+![Código](https://i.imgur.com/MJrkbxP.png)
+Para crear la interfaz, se abre un nuevo proyecto en: [http://ai2.appinventor.mit.edu](http://ai2.appinventor.mit.edu). Una vez creado el nuevo proyecto, se arma primero la interfaz, los pasos están a continuación.
+1. Se selecciona la pestaña *User Interface* en el menu *Palette*
+2. Del menú desplegado, se arrastra la opción *List Picker* a la interfaz del teléfono.
+3. Se realiza el mismo procedimiento anterior con la opción *Switch*.
+4. Ahora, en el menú *Components* se selecciona el switch creado, el *Switch1*.
+5. En el menú *properties* se busca el cuadro *Text* y en la casilla continua se escribe lo que se quiere que diga el botón.
+6. En la esquina superior derecha, se selecciona la opción *blocks*. Una vez llegue a esta sección, pida a ayuda a su instructor para continuar.
