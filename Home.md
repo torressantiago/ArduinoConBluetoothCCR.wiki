@@ -54,6 +54,15 @@ Por otro lado, el módulo utilizado el HC-05. Este ha sido preconfigurado por el
           digitalWrite (LEDERROR, LOW);
 
         }
+        if (entrada == '1') {
+
+          digitalWrite (LEDVERDE, LOW);
+
+          digitalWrite (LEDCHECK, HIGH);
+
+          digitalWrite (LEDERROR, LOW);
+
+        }
         else {
 
           digitalWrite (LEDERROR, HIGH);
