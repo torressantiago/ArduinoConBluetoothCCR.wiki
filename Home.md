@@ -22,59 +22,34 @@ Por otro lado, el módulo utilizado el HC-05. Este ha sido preconfigurado por el
 ## Código de ejemplo para un solo LED
 
     #define LEDVERDE 2
-
     #define LEDERROR 3
-
     #define LEDCHECK 4
 
     void setup() {
-
       Serial.begin(115200);
-
       pinMode(LEDVERDE, OUTPUT);
-
       pinMode(LEDERROR, OUTPUT);
-
       pinMode(LEDCHECK, OUTPUT);
-
     }
-
     void loop() {
-
       if (Serial.available() >= 1) {
-
         char entrada = Serial.read();
-
         if (entrada == '1') {
-
           digitalWrite (LEDVERDE, HIGH);
-
           digitalWrite (LEDCHECK, HIGH);
-
           digitalWrite (LEDERROR, LOW);
-
         }
         if (entrada == '1') {
-
           digitalWrite (LEDVERDE, LOW);
-
           digitalWrite (LEDCHECK, HIGH);
-
           digitalWrite (LEDERROR, LOW);
-
         }
         else {
-
           digitalWrite (LEDERROR, HIGH);
-
           digitalWrite (LEDVERDE, LOW);
-
           digitalWrite (LEDCHECK, LOW);
-
         }
-
       }
-
     }
 
 # Interfaz en Android
