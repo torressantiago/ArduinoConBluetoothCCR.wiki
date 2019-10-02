@@ -31,6 +31,7 @@ Por otro lado, el módulo utilizado el HC-05. Este ha sido preconfigurado por el
       pinMode(LEDERROR, OUTPUT);
       pinMode(LEDCHECK, OUTPUT);
     }
+
     void loop() {
       if (Serial.available() >= 1) {
         char entrada = Serial.read();
